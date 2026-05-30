@@ -1,16 +1,31 @@
-## Hi there 👋
+ # Hi, I'm Nirmitha 👋
 
-<!--
-**Nirmitha2004/Nirmitha2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+💻 Interested in AI & Computer Vision  
+🚀 Working on Realtime Helmet Detection Projects
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Python
+- OpenCV
+- YOLO
+- Git & GitHub
+- HTML/CSS
+
+---
+
+## 📌 Projects
+
+### 🚦 Realtime Helmet Detection
+AI-based system to detect riders without helmets.
+
+### 🍎 Food Calories estimation from Image using CNN
+Detect food and estimate calories using AI.
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/Nirmitha2004
+- LinkedIn: https://www.linkedin.com/in/nirmithaa-m-0a1615381
+
