@@ -60,31 +60,30 @@ I love building computer vision pipelines, designing deep learning models, and t
 
 ---
 
-### 📂 Featured Projects
 
-#### 1. 🍽️ [Food Calories Estimation from Image using CNN](#)
-*Developed a deep learning pipeline to estimate caloric content from food images using customized Convolutional Neural Networks (CNNs).*
-- **Technologies**: TensorFlow, OpenCV, CNN, Python, NumPy, Pandas, Pillow
-- **Key Outcome**: Built a multi-class image classifier targeting food groups, integrated OpenCV for dynamic preprocessing/bounding boxes, and mapped classified images to calorie density datasets for real-time calorie estimation.
-- [🔗 Source Code & Setup Guide](project_templates/food_calorie_estimation.md)
+## 📂 Featured Projects
 
-#### 2. 🎭 [Unmasking Synthetic Faces (AI Face Detection)](#)
-*Created a highly accurate Deep Learning model to detect AI-generated and deepfake synthetic faces, counteracting digital disinformation.*
-- **Technologies**: MobileNetV2, CNN, Transfer Learning, TensorFlow, OpenCV, Python
-- **Key Outcome**: Applied transfer learning on top of MobileNetV2 to capture subtle visual artifacts (lighting anomalies, textural patterns) typical of GAN/diffusion-generated faces, achieving robust classification accuracy on test sets.
-- [🔗 Source Code & Setup Guide](project_templates/synthetic_face_detection.md)
+### 🍽️ [Food Calories Estimation from Image using CNN](https://github.com/MCA-Food-Recognition-Team/Food_calories_estimation_project)
 
-#### 3. 📉 [Employee Attrition Prediction Platform](#)
-*Built a machine learning pipeline to identify key factors behind employee turnover and predict attrition risks.*
-- **Technologies**: Python, Scikit-learn, Random Forest, Decision Tree, Logistic Regression, Pandas, Seaborn
-- **Key Outcome**: Performed extensive Exploratory Data Analysis (EDA) on HR metrics, handled class imbalance using SMOTE, and optimized Random Forest and Decision Tree classifiers to achieve high recall for turnover prediction.
-- [🔗 Source Code & Setup Guide](project_templates/employee_attrition.md)
+A deep learning application that classifies food images and estimates calorie values using Convolutional Neural Networks (CNNs).
 
-#### 4. 🛒 [Customer Requirement Analysis in E-Commerce](#)
-*Conducted quantitative data analysis and predictive modeling of customer purchasing behavior to improve retention and sales.*
-- **Technologies**: Python, Scikit-learn, Classification Models, Data Analytics, Pandas, Matplotlib
-- **Key Outcome**: Analyzed web-traffic and cart behavior datasets, segmented customers based on purchase patterns, and trained classification models to predict purchase completion probability.
-- [🔗 Source Code & Setup Guide](project_templates/ecommerce_analysis.md)
+**Technologies:** Python, TensorFlow, Keras, OpenCV, NumPy, Pandas
+
+---
+
+### 📦 [Inventory Dashboard](https://github.com/Nirmitha2004/Inventory-dashboard)
+
+An interactive inventory management dashboard built using Python to visualize inventory data and monitor stock efficiently.
+
+**Technologies:** Python
+
+---
+
+### 💰 [Expense Tracker](https://github.com/Nirmitha2004/expense-tracker)
+
+A Streamlit-based personal expense tracker that helps users record, visualize, and analyze daily expenses.
+
+**Technologies:** Python, Streamlit
 
 ---
 
@@ -101,25 +100,38 @@ I love building computer vision pipelines, designing deep learning models, and t
 
 ---
 
-### 📜 Certifications & Publications
-- **Research Publication**: *[Insert Title if any, e.g., "A Comparative Study of Deep Learning Techniques for Synthetic Image Detection" or similar MCA Project Thesis Title]* — Published / Presented at [Institution/Journal Name] (2026).
-- **Professional Certifications**:
-  - *Data Analytics & Visualization* — [Provider, e.g., Coursera / Power BI Certification]
-  - *Deep Learning & Computer Vision with TensorFlow* — [Provider, e.g., RankBook / DeepLearning.AI]
-  - *Python Programming Certification* — RankBook Learning.
+## 📜 Publications
+
+### 📄 Fraud Detection in Financial Market: A Machine Learning Framework (2025)
+- Presented a research paper under the **Artificial Intelligence** track.
+- Explored machine learning techniques for fraud detection using **Yahoo Finance-derived market data**.
+- Applied anomaly detection and classification algorithms to analyze financial transaction patterns.
+
+### 📄 PG Accommodation Stress Among Students: A Survey-Based Study (2026)
+- Presented a research paper under the **Social Sciences** track.
+- Conducted a survey-based study to analyze stress factors affecting students living in PG accommodations.
+- Examined factors such as living conditions, food quality, financial constraints, and academic pressure using statistical analysis.
 
 ---
 
 ### 📬 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/nirmitha-m"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/nirmitha-m"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/nirmithaa-m-0a1615381">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="mailto:nirmitha76@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://github.com/Nirmitha2004">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
 <p align="center">
-  <i>"Leveraging Data and Machine Learning to build intelligent solutions for a better tomorrow."</i><br>
-  ⭐️ Design and content optimized for technical recruiters and ATS parsing.
+  <i>"Leveraging Data and Machine Learning to build intelligent solutions for a better tomorrow  ⭐️ "</i><br>
+  
 </p>
